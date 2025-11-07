@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天津市河西区一饰一生甄选电子商务商行 - 简介</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;500;700&family=Quicksand:wght@400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #4A3E3A;
+            --accent-color: #C49A6C;
+            --bg-gradient-start: #F9F4EF;
+            --bg-gradient-end: #F3ECE4;
+            --card-bg: rgba(255, 255, 255, 0.82);
+            --text-color: #2A1F1C;
+            --muted-color: #6F625C;
+            --border-color: rgba(196, 154, 108, 0.3);
+            --shadow-soft: 0 20px 45px rgba(58, 46, 43, 0.08);
+        }
+
+        body {
+            font-family: 'Quicksand', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            color: var(--text-color);
+            line-height: 1.8;
+            background: linear-gradient(160deg, var(--bg-gradient-start), var(--bg-gradient-end));
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before,
+        body::after {
+            content: '';
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(196, 154, 108, 0.18), transparent 70%);
+            filter: blur(0px);
+            z-index: -2;
+        }
+
+        body::before {
+            top: -200px;
+            left: -150px;
+        }
+
+        body::after {
+            bottom: -220px;
+            right: -120px;
+        }
+
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(249, 244, 239, 0.8);
+            backdrop-filter: saturate(150%) blur(14px);
+            border-bottom: 1px solid rgba(210, 170, 133, 0.2);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            box-shadow: 0 18px 32px rgba(74, 62, 58, 0.12);
+        }
+
+        .navbar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+        }
+
+        .logo {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 24px;
+            letter-spacing: 6px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--muted-color);
+            font-size: 15px;
+            letter-spacing: 1px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 100%;
+            height: 1px;
+            background: var(--accent-color);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.35s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-links a:hover::after {
+            transform: scaleX(1);
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 0 100px;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 18%;
+            right: -120px;
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(196, 154, 108, 0.32), transparent 70%);
+            filter: blur(0px);
+            z-index: -1;
+        }
+
+        .hero-content {
+            width: min(720px, 100%);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid var(--border-color);
+            color: var(--muted-color);
+            font-size: 14px;
+            letter-spacing: 1.4px;
+            margin-bottom: 26px;
+        }
+
+        .hero-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: clamp(42px, 5vw, 64px);
+            font-weight: 500;
+            letter-spacing: 6px;
+            color: var(--primary-color);
+            margin-bottom: 28px;
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: var(--muted-color);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .hero-description {
+            font-size: 18px;
+            max-width: 600px;
+            color: var(--muted-color);
+            margin-bottom: 36px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 28px;
+            border-radius: 999px;
+            font-size: 15px;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #C49A6C, #D7B48A);
+            color: #fff;
+            box-shadow: 0 15px 28px rgba(196, 154, 108, 0.35);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 32px rgba(196, 154, 108, 0.3);
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 18px;
+        }
+
+        .hero-stat {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 20px 18px;
+            text-align: left;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .hero-stat h3 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 28px;
+            color: var(--primary-color);
+            margin-bottom: 6px;
+        }
+
+        .hero-stat p {
+            font-size: 13px;
+            color: var(--muted-color);
+            letter-spacing: 1px;
+        }
+
+        .section {
+            padding: 110px 0;
+        }
+
+        .section-alt {
+            position: relative;
+        }
+
+        .section-alt::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 255, 255, 0.6);
+            z-index: -1;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 60px;
+        }
+
+        .section-subtitle {
+            display: inline-block;
+            font-size: 13px;
+            letter-spacing: 3px;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: clamp(32px, 4vw, 52px);
+            color: var(--primary-color);
+            letter-spacing: 4px;
+            margin-bottom: 24px;
+        }
+
+        .section-intro {
+            font-size: 17px;
+            color: var(--muted-color);
+        }
+
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 28px;
+            margin-bottom: 50px;
+        }
+
+        .highlight-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 28px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .highlight-card h3 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-bottom: 12px;
+        }
+
+        .highlight-card p {
+            font-size: 14px;
+            color: var(--muted-color);
+        }
+
+        .glass-card {
+            background: var(--card-bg);
+            border-radius: 24px;
+            padding: 36px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 20px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 26px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.72);
+            border-radius: 20px;
+            padding: 30px 24px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-soft);
+            text-align: left;
+        }
+
+        .feature-icon {
+            font-size: 34px;
+            margin-bottom: 16px;
+        }
+
+        .feature-card h3 {
+            font-size: 18px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: var(--muted-color);
+            line-height: 1.7;
+        }
+
+        .section-note {
+            font-size: 15px;
+            color: var(--muted-color);
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .value-timeline {
+            position: relative;
+            display: grid;
+            gap: 28px;
+            margin-top: 40px;
+        }
+
+        .value-timeline::before {
+            content: '';
+            position: absolute;
+            left: 28px;
+            top: 10px;
+            bottom: 10px;
+            width: 2px;
+            background: linear-gradient(180deg, rgba(196, 154, 108, 0.2), rgba(196, 154, 108, 0));
+        }
+
+        .value-item {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            padding-left: 60px;
+            position: relative;
+        }
+
+        .value-bullet {
+            position: absolute;
+            left: 18px;
+            top: 20px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #C49A6C, #D7B48A);
+            box-shadow: 0 8px 16px rgba(196, 154, 108, 0.35);
+        }
+
+        .value-number {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 26px;
+            color: var(--accent-color);
+            min-width: 60px;
+            margin-top: 4px;
+        }
+
+        .value-content {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 22px;
+            padding: 28px;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .value-content h3 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .value-content p {
+            font-size: 15px;
+            color: var(--muted-color);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+            align-items: center;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, rgba(196, 154, 108, 0.85), rgba(160, 126, 96, 0.85));
+            border-radius: 28px;
+            padding: 36px;
+            color: #FDF9F3;
+            box-shadow: 0 28px 45px rgba(115, 88, 62, 0.28);
+        }
+
+        .contact-card h3 {
+            font-size: 24px;
+            font-family: 'Noto Serif SC', serif;
+            margin-bottom: 16px;
+        }
+
+        .contact-card p {
+            font-size: 16px;
+            margin-bottom: 18px;
+            color: rgba(255, 255, 255, 0.88);
+        }
+
+        .contact-list {
+            margin-top: 24px;
+            display: grid;
+            gap: 18px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            background: rgba(255, 255, 255, 0.18);
+            padding: 18px;
+            border-radius: 18px;
+        }
+
+        .contact-icon {
+            font-size: 26px;
+        }
+
+        .contact-details h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .contact-details p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .contact-note {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 36px;
+            box-shadow: var(--shadow-soft);
+            color: var(--muted-color);
+            font-size: 15px;
+        }
+
+        .footer {
+            padding: 40px 24px 60px;
+            text-align: center;
+            color: var(--muted-color);
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .footer .footer-tagline {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 16px;
+            color: var(--primary-color);
+            margin-top: 8px;
+            letter-spacing: 3px;
+        }
+
+        .fade-up {
+            opacity: 0;
+            transform: translateY(28px);
+        }
+
+        @media (max-width: 960px) {
+            .nav-links {
+                gap: 20px;
+            }
+
+            .hero {
+                padding-top: 140px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .hero-stats {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+
+            .value-item {
+                padding-left: 48px;
+            }
+
+            .value-timeline::before {
+                left: 22px;
+            }
+
+            .value-bullet {
+                left: 12px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .navbar .container {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                padding: 120px 0 80px;
+            }
+
+            .hero-actions {
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .section {
+                padding: 80px 0;
+            }
+
+            .value-item {
+                flex-direction: column;
+                padding-left: 0;
+            }
+
+            .value-timeline::before {
+                display: none;
+            }
+
+            .value-bullet {
+                position: static;
+                margin-bottom: 16px;
+            }
+
+            .value-number {
+                margin-bottom: 10px;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">一饰一生</div>
+            <ul class="nav-links">
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#products">核心业务</a></li>
+                <li><a href="#values">我们的坚持</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 -->
+    <section class="hero" id="top">
+        <div class="container">
+            <div class="hero-content fade-up">
+                <span class="hero-badge">私人订制 · 手工匠心</span>
+                <h1 class="hero-title">天津市河西区一饰一生甄选电子商务商行</h1>
+                <p class="hero-subtitle">让每一件饰品都承载专属故事</p>
+                <p class="hero-description">
+                    扎根天津的手工文创个体户，以定制吊牌项链为媒介，将情感细节与美学工艺精准衔接，让每一次定制都能被温柔收藏。
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">预约专属定制</a>
+                    <a href="#products" class="btn btn-outline">探索核心服务</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat fade-up">
+                        <h3>1000+</h3>
+                        <p>定制吊牌见证独特纪念</p>
+                    </div>
+                    <div class="hero-stat fade-up">
+                        <h3>双面</h3>
+                        <p>专属镌刻 · 名字 × 纪念日</p>
+                    </div>
+                    <div class="hero-stat fade-up">
+                        <h3>匠人</h3>
+                        <p>全程手工打磨保留温度</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-heading fade-up">
+                <span class="section-subtitle">ABOUT</span>
+                <h2 class="section-title">关于我们</h2>
+                <p class="section-intro">
+                    天津市河西区一饰一生甄选电子商务商行（个体工商户）是一家专注于私人订制吊牌项链的手工文创个体户，深耕文艺风手工饰品领域，以“让每一件饰品都承载专属故事”为核心理念，坚持纯手工打造兼具纪念意义与美学价值的定制吊牌项链，为追求独特性与情感表达的用户提供个性化饰品解决方案。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心业务与产品 -->
+    <section id="products" class="section section-alt">
+        <div class="container">
+            <div class="section-heading fade-up">
+                <span class="section-subtitle">SERVICES</span>
+                <h2 class="section-title">核心业务与产品</h2>
+                <p class="section-intro">
+                    精选纯银、黄铜等高质感材质，融合手工抛光与雕刻技艺，为您的定制吊牌项链打造经久耐看的艺术温度。
+                </p>
+            </div>
+
+            <div class="highlight-grid">
+                <div class="highlight-card fade-up">
+                    <h3>深度沟通</h3>
+                    <p>一对一了解纪念意义、文字内容与图腾喜好，为定制提供灵感。 </p>
+                </div>
+                <div class="highlight-card fade-up">
+                    <h3>设计打磨</h3>
+                    <p>从字体选型到线条细节，多轮确认只为呈现最贴近心意的样貌。</p>
+                </div>
+                <div class="highlight-card fade-up">
+                    <h3>手作呈现</h3>
+                    <p>匠人手工雕刻、抛光与镶嵌，将故事化作可触可感的饰品。</p>
+                </div>
+                <div class="highlight-card fade-up">
+                    <h3>温暖交付</h3>
+                    <p>附带专属保养指引，让饰品陪伴心意与时光的每一次重逢。</p>
+                </div>
+            </div>
+
+            <div class="glass-card fade-up">
+                <p>
+                    我们的核心产品为私人订制吊牌项链，主打“双面专属镌刻”服务：一面可根据用户需求镌刻专属名字、重要纪念日（如生日、纪念日、领证日等）、短句箴言；另一面支持定制专属头像（手绘风格、写实线条等）、星座符号或简约图腾。所有产品均由匠人手工打磨、精雕细琢，选用优质金属材质（如纯银、黄铜等），搭配细腻的手工抛光工艺，成品兼具质感与温度，既适合日常佩戴，也可作为承载情感的纪念礼。
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">✍️</div>
+                    <h3>双面故事镌刻</h3>
+                    <p>名字、纪念日、箴言与头像，在吊牌两面构建专属记忆坐标。</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">🎨</div>
+                    <h3>多元风格表现</h3>
+                    <p>手绘、写实线条、星座或极简图腾，兼容不同情绪与审美表达。</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">🔨</div>
+                    <h3>匠人工艺质感</h3>
+                    <p>手工打磨与抛光层层递进，保留饰品细节中的温度、重量与光泽。</p>
+                </div>
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">💎</div>
+                    <h3>甄选贵金属材质</h3>
+                    <p>纯银、黄铜等材质搭配精致处理，兼顾日常佩戴与长期收藏。</p>
+                </div>
+            </div>
+
+            <p class="section-note fade-up">
+                产品风格以文艺、简约、小众为主，拒绝量产同质化；每一件定制吊牌项链都承载着手工温度与专属记忆，适配情侣纪念、自我表达、亲友馈赠等多元场景。
+            </p>
+        </div>
+    </section>
+
+    <!-- 我们的坚持 -->
+    <section id="values" class="section">
+        <div class="container">
+            <div class="section-heading fade-up">
+                <span class="section-subtitle">VALUES</span>
+                <h2 class="section-title">我们的坚持</h2>
+                <p class="section-intro">
+                    始终坚守“手工匠心 + 个性定制”的核心理念，从材质甄选、设计沟通到镌刻制作，每一个环节都严谨把控。
+                </p>
+            </div>
+
+            <div class="value-timeline">
+                <div class="value-item fade-up">
+                    <span class="value-bullet"></span>
+                    <span class="value-number">01</span>
+                    <div class="value-content">
+                        <h3>手工匠心</h3>
+                        <p>每一件作品都凝聚着匠人的心血与温度。</p>
+                    </div>
+                </div>
+                <div class="value-item fade-up">
+                    <span class="value-bullet"></span>
+                    <span class="value-number">02</span>
+                    <div class="value-content">
+                        <h3>个性定制</h3>
+                        <p>拒绝同质化，打造独一无二的专属饰品。</p>
+                    </div>
+                </div>
+                <div class="value-item fade-up">
+                    <span class="value-bullet"></span>
+                    <span class="value-number">03</span>
+                    <div class="value-content">
+                        <h3>严格把控</h3>
+                        <p>从材质到工艺，每个环节都精益求精。</p>
+                    </div>
+                </div>
+                <div class="value-item fade-up">
+                    <span class="value-bullet"></span>
+                    <span class="value-number">04</span>
+                    <div class="value-content">
+                        <h3>情感信物</h3>
+                        <p>不仅是饰品，更是一份值得珍藏的情感载体。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-heading fade-up">
+                <span class="section-subtitle">CONTACT</span>
+                <h2 class="section-title">联系我们</h2>
+                <p class="section-intro">
+                    如果您渴望拥有一件独一无二的专属吊牌项链，或需要定制有纪念意义的礼品，欢迎与我们联系，我们将为您提供一对一的定制咨询与服务，让每一份心意都能精准呈现。
+                </p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-card fade-up">
+                    <h3>开启专属定制旅程</h3>
+                    <p>填写需求、分享故事、提交图案，我们将第一时间与您对接细节，使灵感快速落地为实物。</p>
+                    <div class="contact-list">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>工作室地址</h4>
+                                <p>天津市河西区 · 手工定制空间</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details">
+                                <h4>定制咨询</h4>
+                                <p>一对一专属服务 · 私信/电话均可</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-note fade-up">
+                    <strong>我们相信，专属设计能让饰品超越装饰本身。</strong><br><br>
+                    手工的温度与您的故事，将在吊牌的肌理中慢慢生长。欢迎即刻预约，体验从灵感捕捉、设计沟通到完成交付的全程贴心陪伴。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 天津市河西区一饰一生甄选电子商务商行(个体工商户) 版权所有</p>
+            <p class="footer-tagline">让每一件饰品都承载专属故事</p>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.querySelector('.navbar');
+
+        const handleNavbarShadow = () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        };
+
+        handleNavbarShadow();
+        window.addEventListener('scroll', handleNavbarShadow);
+
+        document.querySelectorAll('.nav-links a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -60px 0px'
+        };
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.fade-up');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(28px)';
+                el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
